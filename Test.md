@@ -23,3 +23,17 @@ Oblique:
 $$ f(x) = x + \frac{1}{x} $$
 
 $$ f(x) = x ??? $$
+
+## Symmetry
+
+With respect to $x$, it is not symmetric.
+
+$$ y = \frac{x^2 + 1}{x} \left( \neq \right) -y = \frac{x^2 + 1}{x} $$ 
+
+With respect to $y$, it is not symmetric.
+
+$$ y = \frac{x^2 + 1}{x} \left( \neq \right) y = \frac{(-x)^2 + 1}{-x} = \frac{x^2 + 1}{-x}$$ 
+
+With respect to the origin, it is symmetric.
+
+$$ y = \frac{x^2 + 1}{x} \left( = \right) -y = \frac{(-x)^2 + 1}{-x} = \frac{x^2 + 1}{-x}$$
