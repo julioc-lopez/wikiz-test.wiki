@@ -4,7 +4,7 @@ Domain $\mathbb{R} - {0}$
 
 $$ y = \frac{x^2 + 1}{x} = x + \frac{1}{x}$$ 
 
-## Intersections:
+## Intersections
 
 $$ y = \frac{x^2 + 1}{x} = 0 \implies x^2 = -1 \implies \nexists \text{ (Does not exist)}$$
 
