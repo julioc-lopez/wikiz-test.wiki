@@ -23,5 +23,14 @@ classDiagram
       int64 EpochAdvanceOnTotalSizeBytesThreshold
       ...
     }
+    class UpgradeLockIntent {
+      String OwnerID
+      time.Time CreationTime
+      time.Duration AdvanceNoticeDuration
+      time.Duration IODrainTimeout
+      time.Duration StatusPollInterval
+      String Message
+      time.Duration MaxPermittedClockDrift
+    }
 
 ```
