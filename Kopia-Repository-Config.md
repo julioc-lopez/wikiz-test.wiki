@@ -1,5 +1,6 @@
 ```mermaid
 classDiagram
+    EncryptedRepositoryConfig *-- RepositoryConfig
     RepositoryConfig *-- ContentFormat
     RepositoryConfig *-- ObjectFormat
     RepositoryConfig o-- UpgradeLockIntent
