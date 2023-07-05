@@ -1,7 +1,7 @@
-Suppose that concurrent "Maintenance" executions were allowed.
-Could _"double deletion"_ in snapshot GC cause issues with a competing _"content repair"_ from a snapshot creation?
+Suppose that concurrent "Maintenance" executions were allowed. Could _"double deletion"_ in snapshot GC cause issues with a competing _"content repair"_ from a snapshot creation?
+
 In the scenario below, content `C1` would be marked as deleted even after the Snapshot Writer has repaired `C1`.
-Note that in the current implementation, this _should_ not happen, as only a single Maintenance process is allowed, and mutual exclusion is enforced through separate mechanisms.
+Note that in the current implementation, this _should_ not happen, as only a single Maintenance process is allowed, and mutual exclusion is enforced through separate mechanisms. Can this situation occur with non-concurrent (sequential) Maintenance processes?
 
 The blob id for the deleted content could be preserved in the content index, and it could be used later for consistency checks when coalescing content entries in the index. If the blob id of a content deletion does not match the blob id of the immediately preceding create, then prevent the removal of the content entry.
 
@@ -30,6 +30,7 @@ sequenceDiagram
 
 ---
 
+Junk diagram
 ```mermaid
 sequenceDiagram
     participant W as Snapshot Writer
