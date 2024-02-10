@@ -1,4 +1,4 @@
-# Equations (for ???)
+# $f(x) = (x^2 + 1) / x$
 
 Domain $\mathbb{R} - {0}$ 
 
@@ -37,3 +37,7 @@ $$ y = \frac{x^2 + 1}{x} \left( \neq \right) y = \frac{(-x)^2 + 1}{-x} = \frac{x
 With respect to the origin, it is symmetric.
 
 $$ y = \frac{x^2 + 1}{x} \left( = \right) -y = \frac{(-x)^2 + 1}{-x} = \frac{x^2 + 1}{-x}$$
+
+---
+
+![y=x+1divx](https://github.com/julioc-lopez/wikiz-test/assets/21096932/aa62c9e8-5145-474f-8f68-19e8b4024e0e)
