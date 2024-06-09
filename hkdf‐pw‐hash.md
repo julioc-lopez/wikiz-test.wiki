@@ -20,6 +20,20 @@ flowchart
     user("Purpose: user@host") --> hkdf2
     rng[[RNG]] --> salt1[salt 1] --> hkdf2
     rng[[RNG]] --> salt2[salt 2] --> enc-client-secret
-    ckey-gen[[Generate Key]] --> cache-enc-key["Connection Client Cache Encryption Key"] --> enc-client-secret
+    ckey-gen[[Generate Key]] --> cache-enc-key["Connection Client Cache Encryption Key 🔑"] --> enc-client-secret
 
 ```
+
+Workflow for creating a new cache encryption key
+
+Pre-requisites:
+- The connection between the client and the server is encrypted, for example with TLS.
+- The client has already been authenticated with the server using the `user@host` principal.
+
+Steps:
+1. Client generates a new random key (`CCEK`).
+2. Client sends `CCEK` to server
+3. Server derives an envelope encryption key (`EEK`), The corresponding salt use for derivation must be stored (or derived) in the server 
+4. Server encrypts `CCEK` with `EEK` and a newly generated random salt.
+5. Server sends to client: `salt` + `encrypted(CCEK)`.
+6. Client stores `salt` + `encrypted(CCEK)` in local storage.
