@@ -34,4 +34,3 @@ sequenceDiagram
     M2->>-S: Publish index and commit
 %%    M->>-S: Publish index and commit
 ```
-
