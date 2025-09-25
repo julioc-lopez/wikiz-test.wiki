@@ -35,7 +35,7 @@ sequenceDiagram
 ```
 
 - Q: Could a well-behaved[^1] third  client (`C3`) create a new epoch (`i+1`) "too soon"?
-- Q: When the check finishes after E_c_end (using local time), is the check retried? are writes halted?
+- Q: When the check finishes after `E_c_end` (using local time), is the check retried? are writes halted?
 
 
 [^1]: A well-behaved client that is following the "Epoch Advancement Protocol"
